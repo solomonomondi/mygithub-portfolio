@@ -1,4 +1,4 @@
-<h1>Hello, I'm Solomon! <br/><a href="https://github.com/joshmadakor1">Software Engineer</a>, <a href="https://www.linkedin.com/in/joshmadakor/">Huawei HCIA-security certified associate</a>, <a href="https://www.youtube.com/c/joshmadakor">Freelancer</a></h1>
+<h1>Hello, I'm Solomon! <br/><a href="https://github.com/joshmadakor1">Software Engineer student at ALX foundation focusing on backend</a>, <a href="https://www.linkedin.com/in/joshmadakor/">Huawei HCIA-security certified associate</a>, <a href="https://www.youtube.com/c/joshmadakor">Freelancer</a></h1>
 
 <h2>👨‍💻 Software Development Projects:</h2>
 
